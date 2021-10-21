@@ -33,5 +33,5 @@ It should be possible for advanced users to perform frequently used operations i
 Apple is known to make risky changes to their product designs. One of the most controversial was the removal of widely used ports on their 2016 MacBook Pro. The 2021 MacBook Pro, however, reintroduces these ports, allowing their top of the line laptop to be more consistent with user expectations, minimize user memory load, and reintroduce popular shortcuts.
 
 ## References
-Nielsen, J. (1993). Usability Engineering (1st). CA: Morgan Kaufmann Publishers Inc.
+Nielsen, J. (1993). Usability Engineering (1st). CA: Morgan Kaufmann Publishers Inc. \n
 Matney, L. (2016, October 27). Apple's new MacBook Pro kills off most of the ports you probably need. TechCrunch. Retrieved October 21, 2021, from https://techcrunch.com/2016/10/27/apples-new-macbook-pro-just-killed-off-most-of-the-ports-you-probably-need/. 
