@@ -7,9 +7,7 @@
 
 # Heuristic Evaluation of the MacBook Pro
 
-Michael Bautista
-CSC 486 - Human-Computer Interaction Theory and Design
-October 20, 2021
+Michael Bautista | CSC 486 - Human-Computer Interaction Theory and Design | October 20, 2021
 
 
 
